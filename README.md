@@ -1,5 +1,5 @@
 <img width="100" height="57" alt="tumblr_306ca6cb4ccac4393125922164e0e410_f37c60bc_100" src="https://github.com/user-attachments/assets/7291259e-84c5-4923-9f56-de3f748d49e8" /> 
-<img width="100" height="80" alt="tumblr_9bbd1d792f3907b2428c7779d29fe45a_ac5aa508_1280" src="https://github.com/user-attachments/assets/35bc2d71-c3c5-43cf-98c0-4be99f84a6d3" />
+
 
 
 [![Hits](https://hits.sh/github.com/SillyNonbinary.svg?label=Hugs&extraCount=162&color=000000&labelColor=131313)](https://hits.sh/github.com/SillyNonbinary/)
