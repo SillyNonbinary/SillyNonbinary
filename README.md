@@ -4,6 +4,3 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=ADF756&width=435&lines=Thinking+of+heading+back+to+lobby%3F." alt="Typing SVG" /></a>
 
 <img width="736" height="531" alt="download (85)" src="https://github.com/user-attachments/assets/3e9ae287-1857-4ac0-b1b5-4d840d7f4f39" />
-
-
-<img width="730" height="99" alt="tumblr_a32052cfcb1a5fa20127271a2ab7f999_444eae18_1280" src="https://github.com/user-attachments/assets/afae4773-bfe3-4682-8826-bdca9edf8744" />
